@@ -73,7 +73,7 @@ features = [
 #logo = "assets/logo.png"
 
 [project.theme.font]
-text = "Libre Baskerville"
+text = "Inter"
 code = "Fira Code"
 
 [[project.theme.palette]]
@@ -81,14 +81,14 @@ scheme = "default"
 toggle.icon = "lucide/sun"
 toggle.name = "Switch to dark mode"
 palette.primary = "indigo"
-palette.accent = "indigo"
+palette.accent = "blue"
 
 [[project.theme.palette]]
 scheme = "slate"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to light mode"
 palette.primary = "indigo"
-palette.accent = "indigo"
+palette.accent = "blue"
 
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
